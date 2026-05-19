@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siz uchun... ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blur-circle pink-blur"></div>
+    <div class="blur-circle yellow-blur"></div>
+
+    <audio id="bg-music" src="bts.mp3" loop></audio>
+
+    <div id="preloader" class="preloader">
+        <div class="speedometer">
+            <div class="gauge-arc"></div>
+            <div id="needle" class="needle"></div>
+            <span class="speed-label">Speed</span>
+            <span id="speed-number" class="speed-number">0</span>
+            <span class="speed-unit">km/h</span>
+        </div>
+        <p class="loading-text">Tizim qizimoqda... 🏍️</p>
+    </div>
+
+    <div id="main-card" class="card hidden">
+        
+        <div id="stage-intro" class="stage">
+            <h1>Salom... ✨</h1>
+            <p>Men ko'p gapira oladigan odam emasligimni bilasan. Shuning uchun o'zim bilgan tilda — kod yordamida senga nimanidir ko'rsatmoqchi bo'ldim.</p>
+            <button onclick="nextStage('quiz1')" class="btn-main">Kichik o'yinni boshlash 🎮</button>
+        </div>
+
+        <div id="stage-quiz1" class="stage hidden">
+            <span class="step-counter">Savol 1 / 3</span>
+            <h2>Dunyoning eng zo'r guruhi qaysi? 🎵</h2>
+            <div class="quiz-options">
+                <button onclick="alert('Eee yo\'g\'e, adashding 😂')" class="btn-option">One Direction</button>
+                <button onclick="nextStage('quiz2')" class="btn-option special-btn">BTS (방탄소년단) 💜</button>
+                <button onclick="alert('Yo\'q, bu emas unchalik 😜')" class="btn-option">Blackpink</button>
+            </div>
+        </div>
+
+        <div id="stage-quiz2" class="stage hidden">
+            <span class="step-counter">Savol 2 / 3</span>
+            <h2>Yozning jaziramasida eng zo'r shirinlik nima? 🍦</h2>
+            <div class="quiz-options">
+                <button onclick="nextStage('quiz3')" class="btn-option special-btn">Muzqaymoq tiyiniga arziydi! 😍</button>
+                <button onclick="alert('Issiqda shokolad yeb bo\'ladimi? 🍫')" class="btn-option">Issiq Shokolad</button>
+                <button onclick="alert('Pishiriqlar og\'irlik qiladi 🍰')" class="btn-option">Tort yoki Pishiriq</button>
+            </div>
+        </div>
+
+        <div id="stage-quiz3" class="stage hidden">
+            <span class="step-counter">Savol 3 / 3</span>
+            <h2>Ushbu ranglardan qaysi biri senga ko'proq yoqadi? 🎨</h2>
+            <div class="quiz-options">
+                <button onclick="alert('Yaqin kelding, lekin yana bitta variant bor 😉')" class="btn-option">Faqat Pushti</button>
+                <button onclick="alert('Sariq ham yaxshi, lekin asosiysi emas 💛')" class="btn-option">Faqat Sariq</button>
+                <button onclick="nextStage('letter')" class="btn-main">Sariq va Pushti kombinatsiyasi! ✨</button>
+            </div>
+        </div>
+
+        <div id="stage-letter" class="stage hidden">
+            <h2 class="gradient-text">Hamma javob to'g'ri! 🏁</h2>
+            <div class="letter-text">
+                Ko'rib turganingdek, sening nimalarni yoqtirishingdan tortib, xohishinggacha yaxshi biladigan bir yigit bor... <br><br>
+                Biz uzoq vaqtdan beri do'stmiz, lekin oxirgi paytlarda senga bo'lgan tuyg'ularim shunchaki o'rtoqlikdan ancha o'tib ketganini tushundim. Bu sahifani senga aytolmagan gaplarimni yetkazish uchun yozdim. <br><br>
+                Men bilan shunchaki do'st emas, undan ham yaqinroq bo'lishga, rozimisan?🤔
+            </div>
+            
+            <div class="final-actions">
+                <button onclick="alert('UAALAA! 🎉 Bu men uchun eng baxtli kun! Senga srazi yozaman! 💜')" class="btn-main flex-1">Ha! 🥰</button>
+                <button id="no-btn" class="btn-secondary">Yo'q 😢</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
